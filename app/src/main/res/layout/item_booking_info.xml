@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 1. 定义变量，类型为我们的实体类 ShipInfo -->
+    <data>
+        <variable
+            name="originCityInfo"
+            type="com.carlos.android.mobiletest.data.entity.CityInfo" />
+        <variable
+            name="destCityInfo"
+            type="com.carlos.android.mobiletest.data.entity.CityInfo" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_weight="1">
+
+            <!-- 展示 code -->
+            <TextView
+                android:id="@+id/tv_origin_code"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{originCityInfo.code}"
+                android:textSize="16sp"
+                android:textColor="#FF0000"
+                tools:text="BBB"/>
+
+            <!-- 展示 displayName -->
+            <TextView
+                android:id="@+id/tv_origin_display_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{originCityInfo.displayName}"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:layout_weight="2"
+                tools:text="BBB DisplayName"/>
+
+            <!-- 展示 url -->
+            <TextView
+                android:id="@+id/tv_origin_url"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{originCityInfo.url}"
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:layout_weight="3"
+                tools:text="www.ship.com"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=">>>"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_weight="1">
+
+            <!-- 展示 code -->
+            <TextView
+                android:id="@+id/tv_dest_code"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{destCityInfo.code}"
+                android:textSize="16sp"
+                android:textColor="#FF0000"
+                tools:text="BBB"/>
+
+            <!-- 展示 displayName -->
+            <TextView
+                android:id="@+id/tv_dest_display_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{destCityInfo.displayName}"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:layout_weight="2"
+                tools:text="BBB DisplayName"/>
+
+            <!-- 展示 url -->
+            <TextView
+                android:id="@+id/tv_dest_url"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{destCityInfo.url}"
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:layout_weight="3"
+                tools:text="www.ship.com"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>
